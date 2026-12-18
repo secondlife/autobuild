@@ -12,16 +12,12 @@ jobs:
     strategy:
       matrix:
         os: [ubuntu-latest, macos-latest, windows-latest]
-        python-version: ["3.15.3"]
+        python-version: ["3.15]
         include:
           - os: ubuntu-latest
-            python-version: "3.8.18"
+            python-version: "3.10"
           - os: ubuntu-latest
-            python-version: "3.9.25"
-          - os: ubuntu-latest
-            python-version: "3.10.22"
-          - os: ubuntu-latest
-            python-version: "3.11.18"
+            python-version: "3.11"
     env:
       OS: ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
